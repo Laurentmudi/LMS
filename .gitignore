@@ -1,0 +1,12 @@
+# Flask / Python
+__pycache__/
+venv/
+.venv/
+.env
+
+uploads/
+
+# React / Node
+node_modules/
+build/
+dist/
